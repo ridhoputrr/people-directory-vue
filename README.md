@@ -106,4 +106,4 @@ This project demonstrates:
 
 ## License
 
-This project is created for educational purposes and personal portfolio development.
+This project is created for educational purposes.
